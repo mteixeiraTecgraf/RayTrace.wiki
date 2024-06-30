@@ -1,10 +1,8 @@
 # RayTrace
 
-## Breve Descrição
-
 Este software é uma implementação de um algoritmo de traçado de raios em um framework web, com modelagem de cena e configuração de parâmetros. O programa se enquadra na área de computação gráfica e destina-se a pessoas interessadas em entender a modelagem de um simulador físico de cenas gráficas utilizando algoritmos de traçado de raios com iluminação global e técnicas de aceleração do processo. Embora utilize uma tecnologia que pode se tornar obsoleta rapidamente, espera-se que seja uma ferramenta valiosa para a experimentação de algoritmos e aprendizado de técnicas.
 
-### Funções Específicas
+## Funções Específicas
 - Exibição de um modelo de renderizador.
 - Framework para modelagem de cenas.
 - Visualização de cenas modeladas para renderização com RayTrace.
@@ -18,13 +16,13 @@ Este software é uma implementação de um algoritmo de traçado de raios em um 
 - Implementação utilizando técnicas de estimação de integrais de Monte Carlo.
 - Utilização da técnica da roleta russa.
 
-### Público-alvo
+## Público-alvo
 O programa foi concebido para atender alunos de computação gráfica, algoritmos de traçado de raios, técnicas de simulação física e técnicas de otimização.
 
-### Natureza do Programa
+## Natureza do Programa
 Este é um experimento web de modelagem e aplicação de algoritmos de traçado de raios com diversas configurações e cenários.
 
-### Ressalvas
+## Ressalvas
 O software utiliza processamento em CPU, podendo ser mais lento que aplicações convencionais que utilizam GPU e/ou aceleradores gráficos.
 
 
@@ -57,8 +55,6 @@ Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parci
 - [ ] TODO Descrição ou modelo funcional do software
 - [ ] TODO Sobre o código (detalhes da linguagem ou da técnica de programação utilizada, da estratégia de comentários em linha, das diretivas de compilação, se houver, etc.)
 
-
-- [ ] TODO Escrever sobre o Modelo de Exemplo
 
 ## Arquitetura
 
@@ -109,6 +105,8 @@ Os dados principais manipulados pelo software incluem definições de cenas, ent
 
 Abaixo, podemos ver um modelo simplificado do arquivo YAML para montar a cena.
 
+
+- [ ] TODO Escrever sobre o Modelo de Exemplo
 ```yaml
 CONFIG:
   scene_name: "Example Scene"
