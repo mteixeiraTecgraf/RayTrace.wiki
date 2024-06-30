@@ -165,6 +165,10 @@ A semântica do software refere-se ao significado e uso dos dados de configuraç
 3. **Formas e Transformações:**
    - Definem a geometria dos objetos e como eles são posicionados e orientados na cena.
 
+4. **Interação Raio na Cena**
+<img width="683" alt="ModeloInteração raio-cena" src="https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/a01c125d-ee91-4566-8312-71081cba2cd5">
+
+
 ## Fluxo de Trabalho
 
 O fluxo de trabalho típico para o uso do software é o seguinte:
