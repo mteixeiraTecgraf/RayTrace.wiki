@@ -2,6 +2,9 @@
 
 Este software é uma implementação de um algoritmo de traçado de raios em um framework web, com modelagem de cena e configuração de parâmetros. O programa se enquadra na área de computação gráfica e destina-se a pessoas interessadas em entender a modelagem de um simulador físico de cenas gráficas utilizando algoritmos de traçado de raios com iluminação global e técnicas de aceleração do processo. Embora utilize uma tecnologia que pode se tornar obsoleta rapidamente, espera-se que seja uma ferramenta valiosa para a experimentação de algoritmos e aprendizado de técnicas.
 
+
+![image](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/12bf5613-eb3b-45eb-aec5-706c3d6a0635)
+
 ## Funções Específicas
 - Exibição de um modelo de renderizador.
 - Framework para modelagem de cenas.
@@ -334,8 +337,30 @@ O formato mais prático para a elaboração de um manual de uso é seguir a estr
 >>> Repita a estrutura do Guia acima para cada tarefa e função básica.
 
 ```
+## Cenas
+![Cena3_config1_01](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/415e10b3-2542-4e1c-bf9c-a4ef7c01ffee)
 
+![image](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/755aec31-4f2e-4808-9c2a-12c7caffec4a)
+![Cena2_config5_25](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/83cb2303-cb36-442a-b614-8723d4405789)
+
+![image](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/eab3e4e9-a52a-4690-bf2a-4d07ffbc8bc1)
+
+![scene4_config1_15](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/baca317a-71a2-46dd-9021-e50c5a3d65bf)
+![Scene4_config2_200](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/a8aeda70-69a3-42b0-a5a2-4402dc04dfbc)
+![normal1](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/b49d1005-0f0c-408a-91d1-cd8e77b43927)
+![normal2](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/30986097-6581-4829-b1ee-23490553016b)
+
+
+### Outras
+![Canvas_0_100x100_116_Normal](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/409ae54e-fe8f-4a17-b48d-a082f0199b1e)
+![Canvas_0_100x100_120](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/7f4c5462-a188-459c-ae4f-9054440a970b)
+![Canvas_1_100x100_120](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/554e5b68-1d32-4592-bae2-74185e78e4bb)
+![Canvas_2_100x100_120](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/c4644c38-1689-4ee8-922c-29b72578f18e)
+![Canvas_3_100x100_120](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/fc5793f3-b2ec-4173-aa28-cc6ee0b4c35b)
+![Canvas_4_100x100_120](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/8592ede6-73e4-4f5c-938e-d98f60dc3284)
+![Canvas_5_100x100_120](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/1143a9ee-c3df-4388-a258-9955de891d96)
 
 ## Observação
 - Este Projeto foi inicialmente desenvolvido como parte da disciplina de Fundamentos a Computação Gráfica do Curso de Mestrado em Ciencia da Computação da PUC-RIO
 - Esta documentação foi atualizada como parte da disciplina de Projeto Final de Programação do Curso de Mestrado em Ciencia da Computação da PUC-RIO
+- O modelo de referencia para este trabalho pode ser encontrado [neste Link](https://www.pbr-book.org/). Acesse para mais informações.
