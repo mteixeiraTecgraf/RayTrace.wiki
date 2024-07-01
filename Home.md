@@ -54,9 +54,6 @@ João cria cenas complexas com muitos detalhes, está trabalhando em uma cena de
 ## Documentação Técnica do Projeto
 
 Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parcialmente, o seu programa. Portanto, ofereça todas as informações necessárias. Os três itens a seguir são os mais utilizados. Escolha com o(a) orientador(a) do projeto quais destes itens devem ser incluídos. Para cada item incluído, crie uma seção específica.
-- [ ] TODO Descrição ou modelo de arquitetura, dados, semântica ou outra dimensão relevante do software 
-- [ ] TODO Descrição ou modelo funcional do software
-- [ ] TODO Sobre o código (detalhes da linguagem ou da técnica de programação utilizada, da estratégia de comentários em linha, das diretivas de compilação, se houver, etc.)
 
 
 ## Arquitetura
@@ -304,43 +301,6 @@ Abaixo podemos ver um diagrama de sequencia ilustrando o Fluxo mostrado anterior
 - **Descrição:** Todos os algoritmos de renderização e traçado de raios devem ser implementados internamente, sem utilizar algoritmos prontos ou bibliotecas externas.
 - **Prioridade:** Alta
 
-## Manual de Utilização para Usuários Contemplados
-
-- [ ] TODO Escrever sobre o Manual de Utilização
-> O manual de utilização deve ser elaborado **para todos os tipos de usuários contemplados**. Deve também ser consistente com todo o restante do conteúdo da Wiki, o que inclui descrição, cenários e documentação técnica.
-
-O formato mais prático para a elaboração de um manual de uso é seguir a estrutura sugerida a seguir, **para cada tarefa que o usuário pode realizar (o que envolve usar várias funções) e para cada função básica que o programa oferece**:
-
-```
-{ 
-  Guia de Instruções:
-  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-  Para [Tarefa A: por exemplo, no cenário usado, BUSCAR VÍDEO] faça:
-  Passo 1: ...
-  Passo 2: ...
-  ...
-  Passo N: ...
-
-  >>> Se houver diferentes maneiras de realizar a Tarefa A, descreva cada uma delas.
-  >>> E se em certos contextos, uma alternativa for melhor que outra, informe e explique.
-
-  Exceções ou potenciais problemas:
-  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-  Se [Condição Prevista C1: por exemplo, o vídeo for encontrado mas o link está 'quebrado']
-     {
-     Então faça: [Passo 1, Passo 2, ..., Passo N] 
-     ou
-     É porque: [explique o problema, se não há uma sugestão para solucionar] 
-     } 
-  
-  Se [Condição Prevista C2: ... 
-  ...
-  Se [Condição Prevista CN: ...      
-}
-
->>> Repita a estrutura do Guia acima para cada tarefa e função básica.
-
-```
 ## Cenas
 ![Cena3_config1_01](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/415e10b3-2542-4e1c-bf9c-a4ef7c01ffee)
 
