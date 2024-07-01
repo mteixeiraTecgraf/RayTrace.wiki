@@ -240,66 +240,49 @@ Abaixo podemos ver um diagrama de sequencia ilustrando o Fluxo mostrado anterior
 
 ## Requisitos Não Funcionais
 
-### 1. Desempenho
-#### 1.1. Monitoramento do Tempo de Renderização
+### 1. Monitoramento do Tempo de Renderização
 - **ID:** RNF-01
 - **Descrição:** O sistema deve permitir que os usuários acompanhem e estimem a duração da renderização de cenas.
-- **Prioridade:** Alta
 
-#### 1.2. Especificações de Hardware
+### 2. Especificações de Hardware
 - **ID:** RNF-02
 - **Descrição:** O sistema deve utilizar CPU e consumir até 4GB de RAM, sendo projetado para configurações de hardware modernas.
-- **Prioridade:** Alta
 
-### 2. Usabilidade
-#### 2.1. Interface do Usuário
+### 3. Interface do Usuário
 - **ID:** RNF-03
 - **Descrição:** A interface do sistema deve ser uma aplicação web desenvolvida com o framework Angular.
-- **Prioridade:** Alta
 
-#### 2.2. Suporte a Múltiplos Idiomas
+### 4. Suporte a Múltiplos Idiomas
 - **ID:** RNF-04
 - **Descrição:** A interface do sistema deve oferecer suporte para termos em inglês e português.
-- **Prioridade:** Média
 
-### 3. Confiabilidade
-#### 3.1. Tratamento de Falhas de Hardware
+### 5. Tratamento de Falhas de Hardware
 - **ID:** RNF-05
 - **Descrição:** O sistema não deve tratar falhas de hardware durante a renderização, mas deve ser robusto para falhas comuns.
-- **Prioridade:** Média
 
-### 4. Manutenibilidade
-#### 4.1. Convenções de Codificação
+### 6. Convenções de Codificação
 - **ID:** RNF-06
 - **Descrição:** O sistema deve ser desenvolvido utilizando orientação a objetos e TypeScript, seguindo boas práticas de codificação.
-- **Prioridade:** Alta
 
-### 5. Portabilidade
-#### 5.1. Sistemas Operacionais Suportados
+### 7. Sistemas Operacionais Suportados
 - **ID:** RNF-07
 - **Descrição:** O sistema deve ser compatível com qualquer sistema operacional capaz de executar um servidor web e cliente HTML5.
-- **Prioridade:** Alta
 
-#### 5.2. Navegadores Suportados
+### 8. Navegadores Suportados
 - **ID:** RNF-08
 - **Descrição:** O sistema deve ser compatível com qualquer navegador moderno que suporte aplicações web desenvolvidas em Angular.
-- **Prioridade:** Alta
 
-### 6. Tecnologia e Implementação
-#### 6.1. Uso de Modelos e Classes Próprias
+### 9. Uso de Modelos e Classes Próprias
 - **ID:** RNF-09
 - **Descrição:** O sistema deve utilizar modelos e classes próprias para a modelagem e renderização de cenas, sem recorrer a ferramentas prontas ou bibliotecas externas específicas para essa tarefa.
-- **Prioridade:** Alta
 
-#### 6.2. Exclusão de Aceleradores Gráficos
+### 10. Exclusão de Aceleradores Gráficos
 - **ID:** RNF-10
 - **Descrição:** O sistema não deve utilizar aceleradores gráficos como GPUs para o processamento de renderização.
-- **Prioridade:** Alta
 
-#### 6.3. Implementação de Algoritmos Internamente
+### 11. Implementação de Algoritmos Internamente
 - **ID:** RNF-11
 - **Descrição:** Todos os algoritmos de renderização e traçado de raios devem ser implementados internamente, sem utilizar algoritmos prontos ou bibliotecas externas.
-- **Prioridade:** Alta
 
 ## Cenas
 ![Cena3_config1_01](https://github.com/mteixeiraTecgraf/RayTrace/assets/104939740/415e10b3-2542-4e1c-bf9c-a4ef7c01ffee)
